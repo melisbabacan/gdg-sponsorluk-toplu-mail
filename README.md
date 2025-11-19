@@ -1,0 +1,1 @@
+# gdg-sponsorluk-toplu-mail
